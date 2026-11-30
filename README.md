@@ -88,12 +88,9 @@ my-website/
 
 ## 提交历史说明
 
-TODO：在实验 3 完成后，补充主要提交记录及其用途，例如：
-
-- `首次提交：初始化项目`
-- `添加 AI 生成的网页初版`
-- `多轮迭代：调整布局与配色`
-- `修复合并冲突：feature 分支样式`
+- `078f778` 首次提交：初始化项目骨架（README.md、.gitignore）
+- `d8c1b1b` 添加网页初版（AI 辅助生成）：index.html、css/style.css、js/script.js
+- `c94eb58` 迭代：主色改为绿色并增强标题视觉（AI IDE 多轮对话修改，仅改动 css/style.css）
 
 ## 验收自查清单
 
