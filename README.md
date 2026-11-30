@@ -71,7 +71,7 @@ git pull
 - 云服务器系统：TODO（如 Ubuntu 22.04）
 - 公网 IP：TODO
 - 在线访问地址：TODO（如 <http://你的公网IP）>
-- 仓库地址：TODO（GitHub / Gitee）
+- 仓库地址：https://github.com/Lakykillers/my-website
 - Nginx 根目录：TODO（如 /var/www/my-website）
 
 ## 目录结构
