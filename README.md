@@ -91,13 +91,17 @@ my-website/
 - `078f778` 首次提交：初始化项目骨架（README.md、.gitignore）
 - `d8c1b1b` 添加网页初版（AI 辅助生成）：index.html、css/style.css、js/script.js
 - `c94eb58` 迭代：主色改为绿色并增强标题视觉（AI IDE 多轮对话修改，仅改动 css/style.css）
+- `76453c5` 添加冲突演示文件
+- `a7146f2` feature: 修改冲突演示文件（feature 分支提交）
+- `f54d885` main: 修改冲突演示文件（main 分支提交，制造冲突）
+- `ec7e6bc` 解决合并冲突：合并 main 与 feature 的修改（merge commit，分支图出现分叉与合并）
 
 ## 验收自查清单
 
 - [ ] 网站可正常访问，页面功能完整
 - [ ] 响应式布局正常
-- [ ] 个人信息已替换占位内容
-- [ ] Git 提交历史完整，包含分支与合并记录
-- [ ] README 文档完整
-- [ ] 代码结构清晰
+- [x] 个人信息已替换占位内容
+- [x] Git 提交历史完整，包含分支与合并记录
+- [x] README 文档完整
+- [x] 代码结构清晰
 - [ ] 在线地址与仓库地址已填写
